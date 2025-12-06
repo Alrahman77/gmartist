@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>عارضة الأعمال — جنات</title>
+
+  <!-- Google Font (Arabic friendly) -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Loading Screen (exactly 3s) -->
+  <div id="loader" class="loader" aria-hidden="false">
+    <div class="loader-inner">
+      <img src="logo.png" alt="شعار الفنانة" class="loader-logo">
+      <div class="loader-glow" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <!-- Main content hidden initially until loader finishes -->
+  <div id="app" class="app" aria-hidden="true">
+    <header class="site-header">
+      <div class="header-inner">
+        <img src="logo.png" alt="شعار الفنانة" class="header-logo">
+        <h1 class="artist-name">جنات محمد</h1>
+      </div>
+    </header>
+
+    <!-- Hero / Home Section (appears immediately after loader) -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="shape s1"></span>
+        <span class="shape s2"></span>
+        <span class="shape s3"></span>
+      </div>
+      <div class="hero-inner">
+        <img src="logo.png" alt="شعار الفنانة" class="hero-logo">
+        <h2 class="hero-name">جنات محمد</h2>
+      </div>
+    </section>
+
+    <main class="content">
+      <section class="intro">
+        <h2 class="section-title">معرض الأعمال</h2>
+        <p class="lead">مجموعة منتقاة من الأعمال الفنية — لمسة أنثوية وريفية، ألوان هادئة وتكوينات مدروسة.</p>
+      </section>
+
+      <section class="gallery" id="gallery">
+        <!-- Card 1 -->
+        <article class="art-card">
+          <div class="art-media">
+            <!-- Replace artwork1.jpg with your uploaded image -->
+            <img src="picture1.jpg" alt="جمال الطبيعة في رسمة" class="art-img">
+          </div>
+          <div class="art-info">
+            <h3 class="art-title">جمال الطبيعة في رسمة</h3>
+            <p class="art-desc">رسمة مبتكرة توحي باجواء الطبيعة مع لمسات فنية مع الوان بسيطة متقنة بعناية</p>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="art-card">
+          <div class="art-media">
+            <!-- Replace artwork2.jpg with your uploaded image -->
+            <img src="picture2.jpg" alt="الدب الايجابي" class="art-img">
+          </div>
+          <div class="art-info">
+            <h3 class="art-title">الدب الايجابي</h3>
+            <p class="art-desc">دب جميل متفائل يوحي بالإيجابية والتفائل والاشراق سعيد للغاية يحب الحياة</p>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="art-card">
+          <div class="art-media">
+            <!-- Replace artwork3.jpg with your uploaded image -->
+            <img src="picture3.jpg" alt="رسمة كرتونية" class="art-img">
+          </div>
+          <div class="art-info">
+            <h3 class="art-title">رسمة كرتونية</h3>
+            <p class="art-desc">رسمة كرتونية مرحة مزيج بين الرسوم المتحركة والبهجة</p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p>تواصل: <a href="mailto:artist@example.com">Gannatartist@gmail.com</a> • <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a></p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
